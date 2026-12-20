@@ -1,4 +1,4 @@
-##Python
+## Python
 A range of python scripts developed throughout my studies at the University of Wisconsin-River Falls in Fall 2026.
 
 ## Projects
