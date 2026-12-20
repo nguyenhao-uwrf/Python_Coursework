@@ -1,7 +1,7 @@
 ## Python
 A range of python scripts developed throughout my studies at the University of Wisconsin-River Falls in Fall 2026.
 
-## Projects
+Projects
 
 ## Road Trip Calculator
 Computes an approximate number of hours and minutes, as well as fuel volume and associated expenditure for a road trip – and includes checks to avoid dividing by zero. Results are presented in an easy to read format.
