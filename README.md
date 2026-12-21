@@ -3,6 +3,9 @@ A range of python scripts developed throughout my studies at the University of W
 
 ## Projects
 
+### Patrol Car Micro-Rover 
+An autonomous patrol program written in Python and translated to JavaScript for the Freenove Micro:Rover (BBC micro:bit). Uses ultrasonic distance sensing to detect obstacles within 30 cm, compares repeated readings to distinguish moving objects from stationary ones, triggers flashing red/blue RGB LEDs and a musical alarm with a Button A reset, and performs randomized obstacle avoidance around stationary objects.
+
 ### Road Trip Calculator
 Computes an approximate number of hours and minutes, as well as fuel volume and associated expenditure for a road trip – and includes checks to avoid dividing by zero. Results are presented in an easy to read format.
 
